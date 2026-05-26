@@ -286,7 +286,7 @@ export const bookingBookRouter = Router().post("/v2/book", appAuth(true), valida
         }]
       }]);
 
-    syncBookingToErp(syncItems).catch((err) => console.error("[sync] app booking sync failed:", err));
+    syncBookingToErp(syncItems).catch((err) => console.error("[sync] booking sync failed:", err?.message ?? err));
 
     res.status(200).json(responseBooking);
   } catch (error: any) {

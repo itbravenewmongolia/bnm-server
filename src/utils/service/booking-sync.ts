@@ -47,14 +47,14 @@ export const syncBookingToErp = async (items: BookingSyncItem[]) => {
     return;
   }
 
+  const url = `${config.ERP_URL}/erp/bookings/book`;
   try {
     const token = jwt.sign({}, config.JWT_ERP_SECRET, { expiresIn: "1h" });
     await axios.post(
-      `${config.ERP_URL}/erp/bookings/book`,
+      url,
       { items },
       { headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" } }
     );
-    console.log("[sync] booking ERP-д sync амжилттай. items:", items.length);
   } catch (err) {
     logSyncError("syncBookingToErp", err);
     throw err;
