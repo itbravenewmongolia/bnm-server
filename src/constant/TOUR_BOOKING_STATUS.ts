@@ -1,0 +1,7 @@
+export enum TOUR_BOOKING_STATUS {
+  NEW = "NEW",
+  PENDING = "PENDING",
+  CANCELED = "CANCELED",
+  PAID = "PAID",
+  DONE = "DONE"
+}

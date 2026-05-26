@@ -1,0 +1,4 @@
+export enum OBJECT_TYPES {
+  BOOKING = "BOOKING",
+  PAYMENT = "PAYMENT"
+}

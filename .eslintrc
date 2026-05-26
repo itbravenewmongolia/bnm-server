@@ -1,0 +1,54 @@
+{
+  "root": true,
+  "parser": "@typescript-eslint/parser",
+  "plugins": ["@typescript-eslint"],
+  "extends": ["eslint:recommended", "plugin:@typescript-eslint/eslint-recommended", "plugin:@typescript-eslint/recommended"],
+  "rules": {
+    "@typescript-eslint/no-non-null-assertion": "off",
+    "@typescript-eslint/indent": "off",
+    "@typescript-eslint/no-empty-function": "off",
+    "camelcase": [2, { "properties": "always" }],
+    "comma-dangle": ["error", "never"],
+    "comma-spacing": ["error", { "after": true }],
+    "eqeqeq": "error",
+    "eol-last": ["error", "never"],
+    "indent": ["error", 2, { "SwitchCase": 1 }],
+    "keyword-spacing": ["error", { "overrides": {
+      "if": { "before": true },
+      "for": { "after": true },
+      "while": { "after": true },
+      "static": { "after": true },
+      "as": { "after": true }
+    } }],
+    "key-spacing": ["error", { 
+      "align": "colon",
+      "afterColon": true,
+      "beforeColon": false 
+    }],
+    "max-len": ["warn", { 
+      "code": 250,
+      "ignoreUrls": true
+    }],
+    "no-mixed-spaces-and-tabs": "off",
+    "no-multiple-empty-lines": ["error", { "max": 1, "maxEOF": 0 }],
+    "no-multi-spaces": ["error", { "ignoreEOLComments": false }],
+    "no-trailing-spaces": ["error", { "skipBlankLines": false }],
+    "no-useless-escape": "off",
+    "object-curly-spacing": ["error", "always"],
+    "quotes": ["error", "double"],
+    "semi": ["error", "always"],
+    "space-before-blocks": ["error", {
+      "functions": "never",
+      "keywords": "always",
+      "classes": "never"
+    }],
+    "space-before-function-paren": [2, {
+      "anonymous": "always",
+      "asyncArrow": "always",
+      "named": "always"
+    }]
+  },
+  "globals": {
+    "module": true
+  }
+}
